@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+publish/
+
+# Files the app writes next to the exe
+config.json
+log.txt
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
